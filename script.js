@@ -53,7 +53,7 @@ function renderProjects() {
   const grid = document.getElementById("projects-grid");
   projects.forEach((project) => {
     const article = document.createElement("article");
-    article.className = "card glass";
+    article.className = "card glass" + (project.private ? " card--wide" : "");
 
     if (project.repo) {
       const link = document.createElement("a");
